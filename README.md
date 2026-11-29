@@ -35,5 +35,4 @@ The objective of this repository is to practise Python programming and improve m
 
 I plan to learn more Python concepts and build projects related to Artificial Intelligence and Data Science.
 
-Thank you for visiting my repository!# My--first-python-project-
-My begginer python programs
+**Thank you for visiting my repository!**
