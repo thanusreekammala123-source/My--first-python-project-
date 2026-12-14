@@ -20,9 +20,9 @@ projects = [
 ]
 
 for project in projects:
-    print(
-        f"{project['team']} created "
-        f"{project['idea']} with "
-        f"{project['users_ai']} AI users "
-        f"and scored {project['score']}."
-    )
+    print("{} created {} with {} AI users and scored {}.".format(
+        project["team"],
+        project["idea"],
+        project["users_ai"],
+        project["score"]
+    
